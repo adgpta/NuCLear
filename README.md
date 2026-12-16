@@ -6,10 +6,11 @@
 
 ### Nucleus-instructed tissue composition using deep learning - _A neural network based cell type classification using nuclei features from fluorescent imaging in 3D_.
 #### Version: 4.1
-#### Author: Amrita Das Gupta
+### Author: Amrita Das Gupta
+### Publication: [Accurate classification of major brain cell types using in vivo imaging and neural network processing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002357)
+Amrita Das Gupta, Livia Asan, Jennifer John, Carlo Beretta, Thomas Kuner, Johannes Knabbe. 
+PLOS Biology 21(11): e3002357 (2023)
 
-#### Publication: [Accurate classification of major brain cell types using in vivo imaging and neural network processing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002357); 
-Amrita Das Gupta, Livia Asan, Jennifer John, Carlo Beretta, Thomas Kuner, Johannes Knabbe. PLOS Biology 21(11): e3002357 (2023)
 ## Dataset availability
 All datasets used in the study can be found [here](https://heidata.uni-heidelberg.de/dataset.xhtml?persistentId=doi:10.11588/data/L3PITA).
 
