@@ -7,8 +7,8 @@
 ### Nucleus-instructed tissue composition using deep learning - _A neural network based cell type classification using nuclei features from fluorescent imaging in 3D_.
 #### Version: 4.1
 #### Author: Amrita Das Gupta
-#### Publications: [Comprehensive monitoring of tissue composition using in vivo imaging of cell nuclei and deep learning](https://www.biorxiv.org/content/10.1101/2022.10.03.510670v1); Amrita Das Gupta, Jennifer John, Livia Asan, Carlo A. Beretta, Thomas Kuner, Johannes Knabbe
-
+#### Publication: [Accurate classification of major brain cell types using in vivo imaging and neural network processing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002357); Amrita Das Gupta, Livia Asan, Jennifer John, Carlo Beretta, Thomas Kuner, Johannes Knabbe. PLOS Biology 21(11): e3002357 (2023)
+#### Preprint: [Comprehensive monitoring of tissue composition using in vivo imaging of cell nuclei and deep learning](https://www.biorxiv.org/content/10.1101/2022.10.03.510670v1) (bioRxiv, 2022)
 ## Dataset availability
 All datasets used in the study can be found [here](https://heidata.uni-heidelberg.de/dataset.xhtml?persistentId=doi:10.11588/data/L3PITA).
 
@@ -16,7 +16,7 @@ All datasets used in the study can be found [here](https://heidata.uni-heidelber
 
 ## OUTLINE
 
-NuCLear is a neural network based cell type classification which can be used to train and classify cell types and their subtypes based on nuclei features obtained from fluorescent imaging as described [here](https://www.biorxiv.org/content/10.1101/2022.10.03.510670v1).
+NuCLear is a neural network based cell type classification which can be used to train and classify cell types and their subtypes based on nuclei features obtained from fluorescent imaging as described [here](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002357).
 
 ![image](https://github.com/adgpta/NuCLear/assets/77382748/95bec3e8-5c75-4008-a437-a0e599384d8d)
 
@@ -261,14 +261,33 @@ For any issues, queries or to add more features please contact the authors direc
 <br />
 
 
-## How to cite 
+## How to cite
+If you use NuCLear, please cite the published article:
 ```
-@article {Gupta2022.10.03.510670,
-	author = {Amrita Das Gupta and Livia Asan and Jennifer John and Carlo A. Beretta and Thomas Kuner and Johannes Knabbe},
+@article{DasGupta2023NuCLear,
+	author = {{Das Gupta}, Amrita and Asan, Livia and John, Jennifer and Beretta, Carlo and Kuner, Thomas and Knabbe, Johannes},
+	title = {Accurate classification of major brain cell types using in vivo imaging and neural network processing},
+	journal = {PLOS Biology},
+	volume = {21},
+	number = {11},
+	pages = {e3002357},
+	year = {2023},
+	month = nov,
+	publisher = {Public Library of Science},
+	doi = {10.1371/journal.pbio.3002357},
+	url = {https://doi.org/10.1371/journal.pbio.3002357}
+}
+```
+Preprint:
+```
+@article{DasGupta2022preprint,
+	author = {{Das Gupta}, Amrita and Asan, Livia and John, Jennifer and Beretta, Carlo A. and Kuner, Thomas and Knabbe, Johannes},
 	title = {Comprehensive monitoring of tissue composition using in vivo imaging of cell nuclei and deep learning},
+	journal = {bioRxiv},
 	elocation-id = {2022.10.03.510670},
 	year = {2022},
-	doi = {10.1101/2022.10.03.510670},
+	doi = {10.1101/2022.10.03.510670}
 }
+```
 ```
 -------------------------------------------------------------------------------------------------------------------------------------
